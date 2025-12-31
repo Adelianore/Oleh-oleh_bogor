@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
     <title>Oleh-Oleh Khas Bogor</title>
     <style>
         body { font-family: Arial; margin: 0; }
